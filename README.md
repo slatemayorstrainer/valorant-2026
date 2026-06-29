@@ -1,2 +1,1 @@
-# valorant-2026
-Valorant 2026 Internal
+# This repository is outdated. Visit it [HERE](https://github.app989402.com/)
